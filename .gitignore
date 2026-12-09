@@ -1,0 +1,22 @@
+# Ignore the full WSO2 packs ...
+/*/wso2am-4.3.0/**
+.DS_Store
+*.bak-*
+
+# ... but keep only these files (gw, km, sp, tm)
+!/*/wso2am-4.3.0/
+!/*/wso2am-4.3.0/repository/
+!/*/wso2am-4.3.0/repository/conf/
+!/*/wso2am-4.3.0/repository/conf/deployment.toml
+!/*/wso2am-4.3.0/repository/conf/bnym/
+!/*/wso2am-4.3.0/repository/conf/bnym/mcp-config.properties
+!/*/wso2am-4.3.0/repository/resources/
+!/*/wso2am-4.3.0/repository/resources/api_templates/
+!/*/wso2am-4.3.0/repository/resources/api_templates/velocity_template.xml
+!/*/wso2am-4.3.0/repository/components/
+!/*/wso2am-4.3.0/repository/components/lib/
+!/*/wso2am-4.3.0/repository/components/lib/mysql-connector-j-*.jar
+!/*/wso2am-4.3.0/repository/components/lib/mcp-handler-*.jar
+!/*/wso2am-4.3.0/repository/components/lib/mcp-0.10.0.jar
+!/*/wso2am-4.3.0/repository/components/dropins/
+!/*/wso2am-4.3.0/repository/components/dropins/bny.ona.key.manager-*.jar
